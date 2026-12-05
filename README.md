@@ -1,6 +1,6 @@
 # Ex.No.  - SIMULATION OF POST PROCESSING IN ADDITIVE MANUFACTURING
 
-### DATE: 
+### DATE: 05-12-2026
 
 ## AIM: 
 ### To simulate the post processing of 3d printed parts via support Removal, UV Curing & Heat Treatment.
@@ -47,8 +47,15 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+<img width="1103" height="594" alt="Screenshot 2026-12-05 191753" src="https://github.com/user-attachments/assets/757e50c9-82c4-4475-abd4-7fd076d04033" />
+
+<img width="1089" height="562" alt="Screenshot 2026-12-05 191814" src="https://github.com/user-attachments/assets/1a7d45fb-1652-49d7-9f44-cc48bc5ad59a" />
+
+<img width="1107" height="613" alt="Screenshot 2026-12-05 191837" src="https://github.com/user-attachments/assets/d671e855-4048-4467-9ea8-2cfec4ac2f78" />
+
+
+### Name: Cheranraj MD
+### Register Number: 26013124
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
